@@ -113,7 +113,7 @@ window.addEventListener('scroll', () => {
 });
 
 // Products Portal Tabs Logic
-const portalLinks = document.querySelectorAll('.portal-link');
+const portalLinks = document.querySelectorAll('.portal-link[data-target]');
 const portalPanes = document.querySelectorAll('.portal-pane');
 
 if (portalLinks.length > 0) {
