@@ -872,6 +872,45 @@ footer * { --text2: rgba(245,230,208,0.55); }
   font-size: 13px;
 }
 
+.guide-species-banner {
+  background: #fff;
+  border: 1.5px solid var(--border2);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow2);
+  margin-bottom: 28px;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  align-items: center;
+}
+
+.guide-species-banner img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.guide-species-caption {
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.guide-species-caption strong {
+  font-family: 'Outfit', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.guide-species-caption span {
+  font-size: 14px;
+  color: var(--text2);
+  line-height: 1.6;
+}
+
 @media (max-width: 900px) {
   .guide-principle-grid {
     grid-template-columns: 1fr;
@@ -882,5 +921,11 @@ footer * { --text2: rgba(245,230,208,0.55); }
   }
   .guide-svg-box {
     height: 220px;
+  }
+  .guide-species-banner {
+    grid-template-columns: 1fr;
+  }
+  .guide-species-banner img {
+    height: 200px;
   }
 }
